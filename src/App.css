@@ -1,0 +1,120 @@
+/* App.css - styling similar to GeeksforGeeks demo */
+*{box-sizing:border-box}
+body {
+  background-color: #f0f0f0;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.card {
+  width: 600px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  padding: 28px;
+}
+
+.heading {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 18px 0;
+  color: #333;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  margin: 12px 0;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.noData {
+  text-align: center;
+  color: #777;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.formRow {
+  margin: 10px 0;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input:focus{
+  border-color:#80bdff;
+  box-shadow:0 0 0 0.2rem rgba(0,123,255,0.15);
+}
+
+.addBtn {
+  width: 100%;
+  padding: 12px;
+  background: #1677ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.list {
+  margin-top: 10px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 12px;
+}
+
+.passwordItem {
+  display: grid;
+  grid-template-columns: 110px 1fr 90px;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  border-radius: 6px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  margin-bottom: 10px;
+}
+
+.label { font-weight:600; font-size:13px; color:#333; }
+.value { font-size:14px; color:#333; word-break:break-word; }
+
+.actions { display:flex; gap:8px; justify-self:end; }
+
+.iconBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding:6px;
+  border-radius:4px;
+}
+
+.iconBtn:hover { background: rgba(0,0,0,0.04); }
+
+.smallBtn {
+  padding:6px 8px;
+  border-radius:4px;
+  cursor:pointer;
+  border:1px solid #e0e0e0;
+  background:white;
+  font-size:13px;
+}
+
+.alert { color: green; font-weight:600; margin-left:8px; font-size:13px; }
+
+.footerNote { font-size:12px; color:#666; margin-top:8px; }
